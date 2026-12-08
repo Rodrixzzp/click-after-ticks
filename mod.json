@@ -1,0 +1,77 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"android": "2.2091"
+	},
+	"version": "v1.0.0",
+	"id": "rodrixzzp.click-after-ticks",
+	"name": "Click After Ticks",
+	"developer": "Rodrixzzp",
+	"description": "Si haces clic un poco antes de tiempo, el mod espera unos ticks y lo ejecuta justo cuando toca (al aterrizar o tocar un orbe).",
+	"settings": {
+		"enabled": {
+			"type": "bool",
+			"name": "Activado",
+			"description": "Enciende o apaga la correccion de clics.",
+			"default": true
+		},
+		"ticks-cube": {
+			"type": "int",
+			"name": "Fuerza: cubo (ticks)",
+			"description": "Cuantos ticks como maximo se retiene un clic temprano en cubo. 0 = apagado para este modo. 4 ticks = 1 frame a 60 fps. Mas alto perdona clics mas tempranos, pero tambien los retrasa mas.",
+			"default": 20,
+			"min": 0,
+			"max": 64
+		},
+		"ticks-ball": {
+			"type": "int",
+			"name": "Fuerza: bola (ticks)",
+			"description": "Igual, para la bola. 0 = apagado para este modo.",
+			"default": 20,
+			"min": 0,
+			"max": 64
+		},
+		"ticks-robot": {
+			"type": "int",
+			"name": "Fuerza: robot (ticks)",
+			"description": "Igual, para el robot. 0 = apagado para este modo.",
+			"default": 20,
+			"min": 0,
+			"max": 64
+		},
+		"ticks-spider": {
+			"type": "int",
+			"name": "Fuerza: arana (ticks)",
+			"description": "Igual, para la arana. 0 = apagado para este modo.",
+			"default": 20,
+			"min": 0,
+			"max": 64
+		},
+		"spam-snap": {
+			"type": "bool",
+			"name": "Spam recto (wave)",
+			"description": "Alinea tus clics a un ritmo fijo cuando spameas en wave, para que queden perfectamente parejos. El primer clic de una racha sale al instante; los siguientes se alinean al ritmo.",
+			"default": true
+		},
+		"spam-cps": {
+			"type": "int",
+			"name": "Spam: clics por segundo",
+			"description": "Ritmo del spam recto. Un clic = apretar y soltar, asi que se alinean 2 eventos por clic. 16 = 16 clics por segundo.",
+			"default": 16,
+			"min": 4,
+			"max": 30
+		},
+		"spam-ship-ufo": {
+			"type": "bool",
+			"name": "Spam recto tambien en nave y UFO",
+			"description": "Aplica el mismo alineado a nave y UFO.",
+			"default": false
+		},
+		"practice-only": {
+			"type": "bool",
+			"name": "Solo en modo practica",
+			"description": "ON: solo corrige en practica. OFF: corrige en todas las partidas.",
+			"default": false
+		}
+	}
+}
