@@ -161,7 +161,7 @@ class $modify(AssistLayer, GJBaseGameLayer) {
         GJBaseGameLayer::handleButton(down, button, isPlayer1);
     }
 
-    void processCommands(float dt) {
+    void processCommands(float dt, bool isHalfTick, bool isLastTick) {
         auto f = m_fields.self();
         f->clock += dt;
 
@@ -187,6 +187,6 @@ class $modify(AssistLayer, GJBaseGameLayer) {
                 if (release) this->deliver(false, btn, p1);
             }
         }
-        GJBaseGameLayer::processCommands(dt);
+        GJBaseGameLayer::processCommands(dt, isHalfTick, isLastTick);
     }
 };
